@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a new account</title>
+    <link rel="stylesheet" href="./js.css">
+    <style>
+
+    </style>
+</head>
+<body onload="initFormValidation()">
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-user-plus"></i> Create a new account</h1>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        
+        <div class="form-container" >
+            <form id="registrationForm" onsubmit="return selly()">
+                <div class="form-section">
+                    <div class="form-group full-width">
+                        <label for="fullName"><i class="fas fa-user"></i> Full name</label>
+                        <div class="input-container">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="fullName" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                        <div class="input-container">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" placeholder="example@gmail.com" required>
+                        </div>
+                    </div>
+                    
+                   <div class="form-group">
+                     <label for="countryCode"><i class="fas fa-globe"></i> Country code </label>
+                        <div class="input-container country-code">
+                             <i class="fas fa-globe"></i>
+                             <select id="countryCode" required>
+                             <option value=""> Select </option>
+                             <option value="+20">+20 (Egypt)</option>
+                             <option value="+966">+966 (Saudi Arabia)</option>
+                             <option value="+971">+971 (UAE)</option>
+                             <option value="+973">+973 (Bahrain)</option>
+                             <option value="+974">+974 (Qatar)</option>
+                             <option value="+962">+962 (Jordan)</option>
+                             <option value="+963">+963 (Syria)</option>
+                             <option value="+964">+964 (Iraq)</option>
+                             <option value="+965">+965 (Kuwait)</option>
+                             <option value="+968">+968 (Oman)</option>
+                             <option value="+212">+212 (Morocco)</option>
+                             <option value="+213">+213 (Algeria)</option>
+                             <option value="+216">+216 (Tunisia)</option>
+                             <option value="+218">+218 (Libya)</option>
+                             <option value="+249">+249 (Sudan)</option>
+                             <option value="+967">+967 (Yemen)</option>
+                             <option value="+961">+961 (Lebanon)</option>
+                             <option value="+970">+970 (Palestine)</option>
+
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone"><i class="fas fa-phone"></i> Phone number</label>
+                        <div class="input-container phone-number">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" id="phone" placeholder="Phone number" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="dob"><i class="fas fa-calendar"></i> Date of birth</label>
+                        <div class="input-container">
+                            <i class="fas fa-calendar"></i>
+                            <input type="date" id="dob" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password"><i class="fas fa-lock"></i> password</label>
+                        <div class="input-container">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="password" placeholder=" password" required>
+                       </div>
+                        <div class="password-strength">
+                            <div class="strength-meter" id="strengthMeter"></div>
+                        </div>
+                        <div class="password-info" id="passwordInfo">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirmPassword"><i class="fas fa-lock"></i> Confirm password</label>
+                        <div class="input-container">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+                        </div>
+                        <div class="password-info" id="confirmPasswordInfo"></div>
+                    </div><br>
+                    
+   <button type="submit" class="submit-btn" style="justify-content: center;">
+                <i class="fas fa-paper-plane"></i>
+                <span class="btn-text"> Submit</span>
+            </button>
+
+
+        </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./js.js"></script>
+    </body>
+</html>
